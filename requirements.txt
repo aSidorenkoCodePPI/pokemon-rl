@@ -1,0 +1,33 @@
+# Pokemon Blue RL Training - Requirements
+# Core dependencies for training Pokemon Blue with reinforcement learning
+
+# RL Framework
+gymnasium>=0.29.0
+stable-baselines3>=2.2.0
+
+# Game Boy Emulator
+pyboy>=2.0.0
+
+# Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# KNN Exploration (frame similarity)
+hnswlib>=0.8.0
+
+# Frame Processing
+einops>=0.7.0
+scikit-image>=0.22.0
+
+# Visualization
+Pillow>=10.0.0
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.9
+
+# Logging & Monitoring
+tensorboard>=2.14.0
+# wandb>=0.15.0  # Optional: uncomment for Weights & Biases logging
+
+# Utilities
+numpy>=1.24.0
+tqdm>=4.66.0

@@ -1,0 +1,32 @@
+# ROM file
+PokemonBlue.gb
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.py[cod]
+
+# Ruff cache
+.ruff_cache/
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# Session data (models, checkpoints, tensorboard logs)
+sessions/
+
+# State files (can be regenerated, but keep .state files for convenience)
+*.ram
+
+# OS files
+.DS_Store
+Thumbs.db
